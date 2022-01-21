@@ -1,5 +1,5 @@
 import Head from "next/head";
-import Image from "next/image";
+import Link from "next/link";
 import styles from "../styles/Home.module.css";
 
 export default function Home() {
@@ -20,13 +20,15 @@ export default function Home() {
         <p className={styles.description}>Explore the projects</p>
 
         <div className={styles.grid}>
-          <a href="/emission-tracker" className={styles.card}>
-            <h2>Emission Tracker &rarr;</h2>
-            <p>
-              Track your CO2 emissions including transport, food, housing and
-              products &amp; services.
-            </p>
-          </a>
+          <Link href="/emission-tracker">
+            <a className={styles.card}>
+              <h2>Emission Tracker &rarr;</h2>
+              <p>
+                Track your CO2 emissions including transport, food, housing and
+                products &amp; services.
+              </p>
+            </a>
+          </Link>
         </div>
       </main>
 
