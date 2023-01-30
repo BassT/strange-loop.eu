@@ -24,7 +24,7 @@ export default function EmissionTracker() {
 
         <p>
           <a href='https://play.google.com/store/apps/details?id=de.strangeloop.emissiontracker'>
-            <img style='width: 300px;' alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png'/>
+            <img style={width: 300} alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png'/>
           </a>
         </p>
       </main>
