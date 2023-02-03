@@ -30,6 +30,18 @@ export default function Home() {
             </a>
           </Link>
         </div>
+
+        <div className={styles.grid}>
+          <Link href="/good-times">
+            <a className={styles.card}>
+              <h2>Good Times &rarr;</h2>
+              <p>
+                Analyse the share of renewable energies and shift plannable 
+                consumption to favourable times.
+              </p>
+            </a>
+          </Link>
+        </div>
       </main>
 
       <footer className={styles.footer}>SR StrangeLoop UG</footer>
