@@ -20,17 +20,17 @@ export default function GoodTimes() {
         <h1 className={styles.title}>Good Times</h1>
 
         <p className={styles.description}>
-          Analyse the share of renewable energies and shift plannable 
+          Analyse the share of renewable energies and shift plannable
           consumption to favourable times.
         </p>
 
         <p>
-          <iframe 
-            style={chartStyle} 
-            width={640} 
-            height={480} 
-            src="https://charts.mongodb.com/charts-project-0-fualn/embed/charts?id=63d83489-e88d-4225-8af7-4167a59a7d3d&maxDataAge=300&theme=dark&autoRefresh=true">
-          </iframe>
+          <iframe
+            style={chartStyle}
+            width={640}
+            height={480}
+            src="https://charts.mongodb.com/charts-project-0-fualn/embed/charts?id=63d83489-e88d-4225-8af7-4167a59a7d3d&maxDataAge=300&theme=dark&autoRefresh=true&attribution=false"
+          ></iframe>
         </p>
       </main>
 
