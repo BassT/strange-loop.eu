@@ -20,7 +20,7 @@ export default function Home() {
         <p className={styles.description}>Explore the projects</p>
 
         <div className={styles.grid}>
-          <Link href="/emission-tracker">
+          <Link legacyBehavior href="/emission-tracker">
             <a className={styles.card}>
               <h2>Emission Tracker &rarr;</h2>
               <p>
@@ -32,11 +32,11 @@ export default function Home() {
         </div>
 
         <div className={styles.grid}>
-          <Link href="/good-times">
+          <Link legacyBehavior href="/good-times">
             <a className={styles.card}>
               <h2>Good Times &rarr;</h2>
               <p>
-                Analyse the share of renewable energies and shift plannable 
+                Analyse the share of renewable energies and shift plannable
                 consumption to favourable times.
               </p>
             </a>
