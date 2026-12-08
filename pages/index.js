@@ -22,10 +22,11 @@ export default function Home() {
         <div className={styles.grid}>
           <Link legacyBehavior href="/gemchat">
             <a className={styles.card}>
-              <h2>Gemchat &rarr;</h2>
+              <h2>Gemchat</h2>
               <p>
                 An AI agent to make local council minutes more accessible.
               </p>
+              <p className={styles.offline}>Gemchat is currently offline</p>
             </a>
           </Link>
         </div>
@@ -56,8 +57,6 @@ export default function Home() {
           </Link>
         </div>
       </main>
-
-      <footer className={styles.footer}>SR StrangeLoop UG</footer>
     </div>
   );
 }

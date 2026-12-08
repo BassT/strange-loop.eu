@@ -1,14 +1,15 @@
 import Head from "next/head";
+import Link from "next/link";
 import styles from "../../styles/Home.module.css";
 
-export default function EmissionTracker() {
+export default function Gemchat() {
   return (
     <div className={styles.container}>
       <Head>
         <title>Gemchat</title>
         <meta
           name="description"
-          content="An AI agent to make local council minutes more accessible."
+          content="An AI agent to make local council minutes more accessible. Gemchat is currently offline."
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>
@@ -20,14 +21,19 @@ export default function EmissionTracker() {
           An AI agent to make local council minutes more accessible.
         </p>
 
+        <p className={styles.offlineBanner}>Gemchat is currently offline</p>
+
+        <p className={styles.note}>
+          The Gemchat service is permanently offline and no longer processes
+          data.
+        </p>
+
         <p>
-          <a className={styles.card} href='https://gemchat.strange-loop.eu'>
-            <b>Try it out &rarr;</b>
-          </a>
+          <Link href="/gemchat/privacy" className={styles.textLink}>
+            Privacy policy
+          </Link>
         </p>
       </main>
-
-      <footer className={styles.footer}>SR StrangeLoop UG</footer>
     </div>
   );
 }
