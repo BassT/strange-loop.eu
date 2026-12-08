@@ -1,9 +1,23 @@
+import Head from "next/head";
+import Link from "next/link";
 import styles from "../../styles/Home.module.css";
 
 export default function Privacy() {
   return (
-    <div className={styles.container}>
+    <div className={`${styles.container} ${styles.legal}`} lang="de">
+      <Head>
+        <title>Datenschutz Gemchat | SR StrangeLoop UG</title>
+        <link rel="icon" href="/favicon.ico" />
+      </Head>
       <h1>Datenschutz&shy;erkl&auml;rung</h1>
+      <p>
+        <strong>Hinweis:</strong> Der Dienst Gemchat ist dauerhaft offline und
+        verarbeitet keine personenbezogenen Daten mehr. Die Anwendung und ihre
+        API sind abgeschaltet. Diese Website wird &uuml;ber GitHub Pages
+        bereitgestellt und setzt keine Cookies und kein Tracking ein. Die
+        allgemeine Datenschutzerkl&auml;rung der Website steht unter{" "}
+        <Link href="/datenschutz">Datenschutz</Link>.
+      </p>
       <h2>1. Datenschutz auf einen Blick</h2>
       <h3>Allgemeine Hinweise</h3>{" "}
       <p>
@@ -26,9 +40,10 @@ export default function Privacy() {
       </p>{" "}
       <h4>Wie erfassen wir Ihre Daten?</h4>{" "}
       <p>
-        Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese
-        mitteilen. Hierbei kann es sich z.&nbsp;B. um Daten handeln, die Sie in
-        ein Kontaktformular eingeben.
+        Wenn Sie uns per E-Mail kontaktieren, verarbeiten wir die Angaben, die
+        Sie uns dabei mitteilen, um Ihre Anfrage zu beantworten. Ein
+        Kontaktformular gibt es auf dieser Website nicht. Der Dienst Gemchat
+        erhebt keine Daten mehr.
       </p>{" "}
       <p>
         Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch
@@ -39,9 +54,10 @@ export default function Privacy() {
       </p>{" "}
       <h4>Wof&uuml;r nutzen wir Ihre Daten?</h4>{" "}
       <p>
-        Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der
-        Website zu gew&auml;hrleisten. Andere Daten k&ouml;nnen zur Analyse
-        Ihres Nutzerverhaltens verwendet werden.
+        Technische Daten werden verarbeitet, damit GitHub Pages die Website
+        ausliefern und absichern kann. Eine Analyse des Nutzerverhaltens findet
+        nicht statt. Der Dienst Gemchat ist offline und verarbeitet keine Daten
+        mehr.
       </p>{" "}
       <h4>Welche Rechte haben Sie bez&uuml;glich Ihrer Daten?</h4>{" "}
       <p>
@@ -61,48 +77,45 @@ export default function Privacy() {
         sich jederzeit an uns wenden.
       </p>
       <h2>2. Hosting</h2>
-      <h3>Hosting mit Amazon Web Services (AWS)</h3>{" "}
+      <h3>Hosting &uuml;ber GitHub Pages</h3>{" "}
       <p>
-        Wir hosten unsere Website bei AWS. Anbieter ist die Amazon Web Services
-        EMEA SARL, 38 Avenue John F. Kennedy, 1855 Luxemburg (nachfolgend: AWS).
+        Der Dienst Gemchat ist dauerhaft offline und verarbeitet keine
+        personenbezogenen Daten mehr. Diese Website wird &uuml;ber GitHub Pages
+        bereitgestellt. Anbieter ist die GitHub Inc., 88 Colin P. Kelly Jr.
+        Street, San Francisco, CA 94107, USA.
       </p>{" "}
       <p>
-        Wenn Sie unsere Website besuchen, werden Ihre personenbezogenen Daten
-        auf den Servern von AWS verarbeitet. Hierbei k&ouml;nnen auch
-        personenbezogene Daten an das Mutterunternehmen von AWS in die USA
-        &uuml;bermittelt werden. Die Daten&uuml;bertragung in die USA wird auf
-        die EU-Standardvertragsklauseln gest&uuml;tzt. Details finden Sie hier:{" "}
-        <a
-          href="https://aws.amazon.com/de/blogs/security/aws-gdpr-data-processing-addendum/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          https://aws.amazon.com/de/blogs/security/aws-gdpr-data-processing-addendum/
-        </a>
-        .
+        Beim Aufruf der Website verarbeitet GitHub Server-Logdaten, insbesondere
+        IP-Adresse, Zeitpunkt des Abrufs, angeforderte URL und User-Agent. Die
+        Verarbeitung dient der Auslieferung der Website und der Sicherheit.
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes
+        Interesse ist die sichere und zuverl&auml;ssige Bereitstellung der
+        Website.
+      </p>{" "}
+      <p>
+        GitHub Inc. sitzt in den USA. Die &Uuml;bermittlung st&uuml;tzt sich auf
+        den Angemessenheitsbeschluss der Europ&auml;ischen Kommission zum EU-US
+        Data Privacy Framework. GitHub ist hiernach zertifiziert. Soweit eine
+        &Uuml;bermittlung nicht vom Data Privacy Framework gedeckt ist, erfolgt
+        sie auf Grundlage von Standardvertragsklauseln nach Art. 46 Abs. 2
+        lit. c DSGVO.
       </p>{" "}
       <p>
         Weitere Informationen entnehmen Sie der Datenschutzerkl&auml;rung von
-        AWS:{" "}
+        GitHub:{" "}
         <a
-          href="https://aws.amazon.com/de/privacy/?nc1=f_pr"
+          href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
           target="_blank"
           rel="noopener noreferrer"
         >
-          https://aws.amazon.com/de/privacy/?nc1=f_pr
+          https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
         </a>
         .
       </p>{" "}
       <p>
-        Die Verwendung von AWS erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f
-        DSGVO. Wir haben ein berechtigtes Interesse an einer m&ouml;glichst
-        zuverl&auml;ssigen Darstellung unserer Website. Sofern eine
-        entsprechende Einwilligung abgefragt wurde, erfolgt die Verarbeitung
-        ausschlie&szlig;lich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO und
-        &sect; 25 Abs. 1 TTDSG, soweit die Einwilligung die Speicherung von
-        Cookies oder den Zugriff auf Informationen im Endger&auml;t des Nutzers
-        (z.&nbsp;B. Device-Fingerprinting) im Sinne des TTDSG umfasst. Die
-        Einwilligung ist jederzeit widerrufbar.
+        Diese Website setzt keine Cookies und keine Tracking- oder
+        Analysedienste ein. Schriftarten und sonstige Ressourcen werden nicht
+        von Drittanbietern geladen.
       </p>
       <h2>3. Allgemeine Hinweise und Pflicht&shy;informationen</h2>
       <h3>Datenschutz</h3>{" "}
@@ -132,10 +145,12 @@ export default function Privacy() {
         Website ist:
       </p>{" "}
       <p>
-        SR StrangeLoop UG
+        SR StrangeLoop UG (haftungsbeschr&auml;nkt)
         <br />
-        Schauinslandstr. 9<br />
+        Schauinslandstra&szlig;e 9<br />
         76199 Karlsruhe
+        <br />
+        Deutschland
       </p>
       <p>E-Mail: strange-loop@posteo.de</p>
       <p>
@@ -162,6 +177,11 @@ export default function Privacy() {
         dieser Website
       </h3>{" "}
       <p>
+        Auf dieser Website werden keine Cookies gesetzt. Eine Einwilligung in
+        Cookies oder einen Zugriff auf Informationen im Endger&auml;t wird
+        nicht eingeholt.
+      </p>{" "}
+      <p>
         Sofern Sie in die Datenverarbeitung eingewilligt haben, verarbeiten wir
         Ihre personenbezogenen Daten auf Grundlage von Art. 6 Abs. 1 lit. a
         DSGVO bzw. Art. 9 Abs. 2 lit. a DSGVO, sofern besondere Datenkategorien
@@ -183,19 +203,13 @@ export default function Privacy() {
       </p>
       <h3>Hinweis zur Datenweitergabe in die USA und sonstige Drittstaaten</h3>{" "}
       <p>
-        Wir verwenden unter anderem Tools von Unternehmen mit Sitz in den USA
-        oder sonstigen datenschutzrechtlich nicht sicheren Drittstaaten. Wenn
-        diese Tools aktiv sind, k&ouml;nnen Ihre personenbezogene Daten in diese
-        Drittstaaten &uuml;bertragen und dort verarbeitet werden. Wir weisen
-        darauf hin, dass in diesen L&auml;ndern kein mit der EU vergleichbares
-        Datenschutzniveau garantiert werden kann. Beispielsweise sind
-        US-Unternehmen dazu verpflichtet, personenbezogene Daten an
-        Sicherheitsbeh&ouml;rden herauszugeben, ohne dass Sie als Betroffener
-        hiergegen gerichtlich vorgehen k&ouml;nnten. Es kann daher nicht
-        ausgeschlossen werden, dass US-Beh&ouml;rden (z.&nbsp;B. Geheimdienste)
-        Ihre auf US-Servern befindlichen Daten zu &Uuml;berwachungszwecken
-        verarbeiten, auswerten und dauerhaft speichern. Wir haben auf diese
-        Verarbeitungst&auml;tigkeiten keinen Einfluss.
+        Beim Hosting &uuml;ber GitHub Pages k&ouml;nnen die im Abschnitt Hosting
+        genannten Server-Logdaten in den USA verarbeitet werden. Andere Tools
+        von Unternehmen in Drittstaaten setzen wir nicht ein. Der Dienst
+        Gemchat ist offline und verarbeitet keine Daten mehr. Zu den Garantien
+        der &Uuml;bermittlung (EU-US Data Privacy Framework, GitHub ist
+        zertifiziert, sowie Standardvertragsklauseln) siehe den Abschnitt
+        Hosting.
       </p>
       <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>{" "}
       <p>
